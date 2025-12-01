@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology - KaleemBlog</title>
+    <meta name="description" content="Browse all Technology articles on KaleemBlog.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Kaleem<span style="color: var(--text-color);">Blog</span></a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="category.html" class="active">Tech</a></li>
+                    <li><a href="category.html">Lifestyle</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0; background: var(--card-bg); border-bottom: var(--glass-border);">
+        <div class="container">
+            <span
+                style="color: var(--primary-color); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Category</span>
+            <h1 style="font-size: 2.5rem; margin-top: 0.5rem;">Technology</h1>
+            <p style="color: var(--text-light);">Latest news, reviews, and tutorials from the tech world.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container main-content" style="margin-top: 3rem;">
+
+        <!-- Blog Posts Grid -->
+        <div class="posts-column">
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://picsum.photos/seed/tech1/600/400" alt="Post Thumbnail">
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Technology</span>
+                        <h2 class="post-title"><a href="post.html">The Future of AI in Web Development</a></h2>
+                        <p class="post-excerpt">Artificial Intelligence is revolutionizing how we build websites. From
+                            automated coding to smart design systems...</p>
+                        <a href="post.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://picsum.photos/seed/tech2/600/400" alt="Post Thumbnail">
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Technology</span>
+                        <h2 class="post-title"><a href="post.html">Top 5 Gadgets to Buy in 2025</a></h2>
+                        <p class="post-excerpt">We've rounded up the most innovative gadgets hitting the market this
+                            year. Check out our top picks...</p>
+                        <a href="post.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://picsum.photos/seed/tech3/600/400" alt="Post Thumbnail">
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Technology</span>
+                        <h2 class="post-title"><a href="post.html">Understanding Quantum Computing</a></h2>
+                        <p class="post-excerpt">Quantum computing is complex, but it's the future. Here's a simple guide
+                            to understanding how it works...</p>
+                        <a href="post.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="post-card">
+                    <div class="post-image">
+                        <img src="https://picsum.photos/seed/tech4/600/400" alt="Post Thumbnail">
+                    </div>
+                    <div class="post-content">
+                        <span class="post-category">Technology</span>
+                        <h2 class="post-title"><a href="post.html">Cybersecurity Best Practices</a></h2>
+                        <p class="post-excerpt">Protecting your data online is more important than ever. Learn the
+                            essential steps to stay safe...</p>
+                        <a href="post.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div style="margin-top: 3rem; display: flex; justify-content: center; gap: 0.5rem;">
+                <a href="#"
+                    style="padding: 0.5rem 1rem; background: var(--primary-color); color: white; border-radius: 8px;">1</a>
+                <a href="#"
+                    style="padding: 0.5rem 1rem; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px;">2</a>
+                <a href="#"
+                    style="padding: 0.5rem 1rem; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px;">3</a>
+                <span style="padding: 0.5rem 1rem;">...</span>
+                <a href="#"
+                    style="padding: 0.5rem 1rem; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px;">Next</a>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <!-- Search Widget -->
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Search</h3>
+                <div style="display: flex; gap: 0.5rem;">
+                    <input type="text" placeholder="Search..."
+                        style="width: 100%; padding: 0.5rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+                    <button
+                        style="padding: 0.5rem 1rem; background: var(--primary-color); color: white; border: none; border-radius: 8px; cursor: pointer;"><i
+                            class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+            <!-- Categories Widget -->
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Categories</h3>
+                <ul class="category-list">
+                    <li><a href="category.html">Technology <span class="category-count">12</span></a></li>
+                    <li><a href="category.html">Design <span class="category-count">8</span></a></li>
+                    <li><a href="category.html">Coding <span class="category-count">15</span></a></li>
+                    <li><a href="category.html">Lifestyle <span class="category-count">5</span></a></li>
+                </ul>
+            </div>
+
+            <!-- Adsterra Sidebar Ad -->
+            <div class="sidebar-widget">
+                <h3 class="widget-title">Sponsored</h3>
+                <div class="ad-placeholder">
+                    <p>Adsterra 300x250 Ad Here</p>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KaleemBlog</h3>
+                    <p style="margin-top: 1rem; color: var(--text-light);">A modern blog sharing insights on technology,
+                        design, and coding. Built for the future.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul style="margin-top: 1rem;">
+                        <li><a href="about.html" style="color: var(--text-light);">About Us</a></li>
+                        <li><a href="contact.html" style="color: var(--text-light);">Contact</a></li>
+                        <li><a href="#" style="color: var(--text-light);">Privacy Policy</a></li>
+                        <li><a href="#" style="color: var(--text-light);">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 KaleemBlog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

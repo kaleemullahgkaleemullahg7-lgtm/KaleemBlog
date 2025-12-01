@@ -1,0 +1,12 @@
+{
+    "name": "kaleemblog",
+    "version": "1.0.0",
+    "description": "Auto blog generation with Gemini API",
+    "main": "generate-post.js",
+    "scripts": {
+        "generate": "node generate-post.js"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0"
+    }
+}

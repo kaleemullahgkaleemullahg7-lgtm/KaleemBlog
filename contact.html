@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - KaleemBlog</title>
+    <meta name="description" content="Get in touch with the KaleemBlog team.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Kaleem<span style="color: var(--text-color);">Blog</span></a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="category.html">Tech</a></li>
+                    <li><a href="category.html">Lifestyle</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li>
+                        <button class="theme-toggle" aria-label="Toggle Dark Mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container main-content" style="margin-top: 3rem; display: block; max-width: 800px;">
+
+        <div class="contact-header" style="text-align: center; margin-bottom: 4rem;">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Get in Touch</h1>
+            <p style="font-size: 1.2rem; color: var(--text-light);">Have a question or want to work together? We'd love
+                to hear from you.</p>
+        </div>
+
+        <div class="contact-grid"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 4rem;">
+            <!-- Contact Info -->
+            <div class="contact-info"
+                style="background: var(--card-bg); padding: 2rem; border-radius: 16px; border: var(--glass-border); box-shadow: var(--shadow);">
+                <h2 style="margin-bottom: 1.5rem;">Contact Information</h2>
+
+                <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;">
+                    <div
+                        style="background: rgba(99, 102, 241, 0.1); padding: 0.8rem; border-radius: 50%; color: var(--primary-color);">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Email</h3>
+                        <p style="color: var(--text-light);">contact@kaleemblog.com</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;">
+                    <div
+                        style="background: rgba(99, 102, 241, 0.1); padding: 0.8rem; border-radius: 50%; color: var(--primary-color);">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Phone</h3>
+                        <p style="color: var(--text-light);">+1 (555) 123-4567</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;">
+                    <div
+                        style="background: rgba(99, 102, 241, 0.1); padding: 0.8rem; border-radius: 50%; color: var(--primary-color);">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.1rem; margin-bottom: 0.2rem;">Location</h3>
+                        <p style="color: var(--text-light);">123 Tech Street, Silicon Valley, CA</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form"
+                style="background: var(--card-bg); padding: 2rem; border-radius: 16px; border: var(--glass-border); box-shadow: var(--shadow);">
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="name" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Name</label>
+                    <input type="text" id="name" placeholder="Your Name"
+                        style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                    <input type="email" id="email" placeholder="Your Email"
+                        style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label for="message"
+                        style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Message</label>
+                    <textarea id="message" rows="5" placeholder="Your Message"
+                        style="width: 100%; padding: 0.8rem; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color); resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit"
+                    style="width: 100%; padding: 1rem; background: var(--primary-color); color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: background 0.3s ease;">Send
+                    Message</button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>KaleemBlog</h3>
+                    <p style="margin-top: 1rem; color: var(--text-light);">A modern blog sharing insights on technology,
+                        design, and coding. Built for the future.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul style="margin-top: 1rem;">
+                        <li><a href="about.html" style="color: var(--text-light);">About Us</a></li>
+                        <li><a href="contact.html" style="color: var(--text-light);">Contact</a></li>
+                        <li><a href="#" style="color: var(--text-light);">Privacy Policy</a></li>
+                        <li><a href="#" style="color: var(--text-light);">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: var(--text-color); font-size: 1.2rem;"><i
+                                class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 KaleemBlog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
